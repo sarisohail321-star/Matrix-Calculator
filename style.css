@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    background-color: rgb(148, 128, 103);
+}
+
+input[type="text"]{
+    width: 2em;
+    height: 2em;
+    text-align: center;
+}
+
+p{
+    width: 2em;
+    height: 2em;
+    text-align: center;
+    background-color: gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    display: flex;
+    gap: 2em;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+}
+
+button{
+    padding: 4px;
+    width: 80px;
+}
+.con{
+    display: inline-block;
+}
+.con2{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+button:hover{
+    background-color: bisque;
+    border: none;
+}
+.sarim1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 1em;
+}
+.sarim3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 1em;
+}
+.sarim2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 1em;
+}
+.sarim4{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    width: 80px;
+}
